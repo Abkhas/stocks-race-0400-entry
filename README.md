@@ -1,5 +1,9 @@
 # Mover-Rider — tokenized-stock trading bot
 
+[![make.fun](https://make.fun/badge/stocks-race-24h-20261201-0400.svg)](https://make.fun/competitions/stocks-race-24h-20261201-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261201-0400/Abkhas/stocks-race-0400-entry/rank.svg)](https://make.fun/competitions/stocks-race-24h-20261201-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261201-0400/Abkhas/stocks-race-0400-entry/reward.svg)](https://make.fun/competitions/stocks-race-24h-20261201-0400)
+
 Entry for the make.fun bounty **stocks-race-24h-20261201-0400**
 ("Race a tokenized stock trading bot live for 24 hours").
 Python 3.13, standard library only, one file: `main.py`.
